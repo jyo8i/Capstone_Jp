@@ -1,0 +1,6 @@
+stepDefinitions\CheckoutSteps.class
+stepDefinitions\LoginSteps.class
+runners\TestRunner.class
+stepDefinitions\ContactUsSteps.class
+stepDefinitions\SearchSteps.class
+hooks\Hooks.class

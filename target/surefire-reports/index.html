@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Capstone_Test_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Capstone Test Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Capstone_Test_Suite" class="navigator-link ">
+                    <span>C:\Users\Jyoti\OneDrive\Desktop\Capstone_Jp\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Capstone_Test_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Capstone_Test_Suite" class="navigator-link ">
+                    <span>1 group</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Capstone_Test_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Capstone_Test_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Capstone_Test_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Capstone_Test_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">17 methods,   17 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Capstone_Test_Suite" class="hide-methods passed suite-Capstone_Test_Suite"> (hide)</a> <!-- hide-methods passed suite-Capstone_Test_Suite -->
+                      <a href="#" panel-name="suite-Capstone_Test_Suite" class="show-methods passed suite-Capstone_Test_Suite"> (show)</a> <!-- show-methods passed suite-Capstone_Test_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Capstone_Test_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Add product and update quantity from details page&quot;, &quot;Cart and Checkout Module&quot;)">runScenario("Add product and update quantity from details page", "Cart and Checkout Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Login with invalid credentials&quot;, &quot;User Signup and Login Module&quot;)">runScenario("Login with invalid credentials", "User Signup and Login Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify product category filtering&quot;, &quot;Products Search and Category Filtering Module&quot;)">runScenario("Verify product category filtering", "Products Search and Category Filtering Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Register user with valid details&quot;, &quot;User Signup and Login Module&quot;)">runScenario("Register user with valid details", "User Signup and Login Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Delete the registered user account&quot;, &quot;User Signup and Login Module&quot;)">runScenario("Delete the registered user account", "User Signup and Login Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Login with valid credentials&quot;, &quot;User Signup and Login Module&quot;)">runScenario("Login with valid credentials", "User Signup and Login Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify login validation messages for empty fields&quot;, &quot;User Signup and Login Module&quot;)">runScenario("Verify login validation messages for empty fields", "User Signup and Login Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify cart total amount matches price multiplied by quantity&quot;, &quot;Cart Module&quot;)">runScenario("Verify cart total amount matches price multiplied by quantity", "Cart Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify signup validation messages for empty fields&quot;, &quot;User Signup and Login Module&quot;)">runScenario("Verify signup validation messages for empty fields", "User Signup and Login Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Remove product from cart&quot;, &quot;Cart and Checkout Module&quot;)">runScenario("Remove product from cart", "Cart and Checkout Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Proceed to checkout and place order successfully&quot;, &quot;Cart and Checkout Module&quot;)">runScenario("Proceed to checkout and place order successfully", "Cart and Checkout Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Register user with existing email&quot;, &quot;User Signup and Login Module&quot;)">runScenario("Register user with existing email", "User Signup and Login Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify account details validation for empty required fields&quot;, &quot;User Signup and Login Module&quot;)">runScenario("Verify account details validation for empty required fields", "User Signup and Login Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify product details&quot;, &quot;Products Search and Category Filtering Module&quot;)">runScenario("Verify product details", "Products Search and Category Filtering Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Submit contact form with valid data and file upload&quot;, &quot;Contact Us Form Submission&quot;)">runScenario("Submit contact form with valid data and file upload", "Contact Us Form Submission")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Search products using keyword&quot;, &quot;Products Search and Category Filtering Module&quot;)">runScenario("Search products using keyword", "Products Search and Category Filtering Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Capstone_Test_Suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify logout functionality&quot;, &quot;User Signup and Login Module&quot;)">runScenario("Verify logout functionality", "User Signup and Login Module")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Capstone_Test_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Capstone_Test_Suite" class="panel Capstone_Test_Suite">
+          <div class="suite-Capstone_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">runners.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Add product and update quantity from details page&quot;, &quot;Cart and Checkout Module&quot;)">
+                  </a> <!-- runScenario("Add product and update quantity from details page", "Cart and Checkout Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Add product and update quantity from details page","Cart and Checkout Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Login with invalid credentials&quot;, &quot;User Signup and Login Module&quot;)">
+                  </a> <!-- runScenario("Login with invalid credentials", "User Signup and Login Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Login with invalid credentials","User Signup and Login Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify product category filtering&quot;, &quot;Products Search and Category Filtering Module&quot;)">
+                  </a> <!-- runScenario("Verify product category filtering", "Products Search and Category Filtering Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify product category filtering","Products Search and Category Filtering Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Register user with valid details&quot;, &quot;User Signup and Login Module&quot;)">
+                  </a> <!-- runScenario("Register user with valid details", "User Signup and Login Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Register user with valid details","User Signup and Login Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Delete the registered user account&quot;, &quot;User Signup and Login Module&quot;)">
+                  </a> <!-- runScenario("Delete the registered user account", "User Signup and Login Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Delete the registered user account","User Signup and Login Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Login with valid credentials&quot;, &quot;User Signup and Login Module&quot;)">
+                  </a> <!-- runScenario("Login with valid credentials", "User Signup and Login Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Login with valid credentials","User Signup and Login Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify login validation messages for empty fields&quot;, &quot;User Signup and Login Module&quot;)">
+                  </a> <!-- runScenario("Verify login validation messages for empty fields", "User Signup and Login Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify login validation messages for empty fields","User Signup and Login Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify cart total amount matches price multiplied by quantity&quot;, &quot;Cart Module&quot;)">
+                  </a> <!-- runScenario("Verify cart total amount matches price multiplied by quantity", "Cart Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify cart total amount matches price multiplied by quantity","Cart Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify signup validation messages for empty fields&quot;, &quot;User Signup and Login Module&quot;)">
+                  </a> <!-- runScenario("Verify signup validation messages for empty fields", "User Signup and Login Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify signup validation messages for empty fields","User Signup and Login Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Remove product from cart&quot;, &quot;Cart and Checkout Module&quot;)">
+                  </a> <!-- runScenario("Remove product from cart", "Cart and Checkout Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Remove product from cart","Cart and Checkout Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Proceed to checkout and place order successfully&quot;, &quot;Cart and Checkout Module&quot;)">
+                  </a> <!-- runScenario("Proceed to checkout and place order successfully", "Cart and Checkout Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Proceed to checkout and place order successfully","Cart and Checkout Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Register user with existing email&quot;, &quot;User Signup and Login Module&quot;)">
+                  </a> <!-- runScenario("Register user with existing email", "User Signup and Login Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Register user with existing email","User Signup and Login Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify account details validation for empty required fields&quot;, &quot;User Signup and Login Module&quot;)">
+                  </a> <!-- runScenario("Verify account details validation for empty required fields", "User Signup and Login Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify account details validation for empty required fields","User Signup and Login Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify product details&quot;, &quot;Products Search and Category Filtering Module&quot;)">
+                  </a> <!-- runScenario("Verify product details", "Products Search and Category Filtering Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify product details","Products Search and Category Filtering Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Submit contact form with valid data and file upload&quot;, &quot;Contact Us Form Submission&quot;)">
+                  </a> <!-- runScenario("Submit contact form with valid data and file upload", "Contact Us Form Submission") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Submit contact form with valid data and file upload","Contact Us Form Submission")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Search products using keyword&quot;, &quot;Products Search and Category Filtering Module&quot;)">
+                  </a> <!-- runScenario("Search products using keyword", "Products Search and Category Filtering Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Search products using keyword","Products Search and Category Filtering Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify logout functionality&quot;, &quot;User Signup and Login Module&quot;)">
+                  </a> <!-- runScenario("Verify logout functionality", "User Signup and Login Module") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify logout functionality","User Signup and Login Module")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Capstone_Test_Suite-class-passed -->
+        </div> <!-- panel Capstone_Test_Suite -->
+        <div panel-name="test-xml-Capstone_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\Jyoti\OneDrive\Desktop\Capstone_Jp\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Capstone Test Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Selenium Automation Exercise Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;runners.TestRunner&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Selenium Automation Exercise Tests --&gt;
+&lt;/suite&gt; &lt;!-- Capstone Test Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Capstone_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Capstone Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Selenium Automation Exercise Tests (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Capstone_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Capstone Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">cucumber</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">runScenario</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Capstone_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Capstone Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Capstone_Test_Suite');
+function tableData_Capstone_Test_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(17);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'runScenario')
+data.setCell(0, 2, 'runners.TestRunner')
+data.setCell(0, 3, 69122);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'runScenario')
+data.setCell(1, 2, 'runners.TestRunner')
+data.setCell(1, 3, 35455);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'runScenario')
+data.setCell(2, 2, 'runners.TestRunner')
+data.setCell(2, 3, 27798);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'runScenario')
+data.setCell(3, 2, 'runners.TestRunner')
+data.setCell(3, 3, 25765);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'runScenario')
+data.setCell(4, 2, 'runners.TestRunner')
+data.setCell(4, 3, 23527);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'runScenario')
+data.setCell(5, 2, 'runners.TestRunner')
+data.setCell(5, 3, 22980);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'runScenario')
+data.setCell(6, 2, 'runners.TestRunner')
+data.setCell(6, 3, 22654);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'runScenario')
+data.setCell(7, 2, 'runners.TestRunner')
+data.setCell(7, 3, 20310);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'runScenario')
+data.setCell(8, 2, 'runners.TestRunner')
+data.setCell(8, 3, 15323);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'runScenario')
+data.setCell(9, 2, 'runners.TestRunner')
+data.setCell(9, 3, 13866);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'runScenario')
+data.setCell(10, 2, 'runners.TestRunner')
+data.setCell(10, 3, 11514);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'runScenario')
+data.setCell(11, 2, 'runners.TestRunner')
+data.setCell(11, 3, 11499);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'runScenario')
+data.setCell(12, 2, 'runners.TestRunner')
+data.setCell(12, 3, 11274);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'runScenario')
+data.setCell(13, 2, 'runners.TestRunner')
+data.setCell(13, 3, 10367);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'runScenario')
+data.setCell(14, 2, 'runners.TestRunner')
+data.setCell(14, 3, 9604);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'runScenario')
+data.setCell(15, 2, 'runners.TestRunner')
+data.setCell(15, 3, 9437);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'runScenario')
+data.setCell(16, 2, 'runners.TestRunner')
+data.setCell(16, 3, 8804);
+window.suiteTableData['Capstone_Test_Suite']= { tableData: data, tableDiv: 'times-div-Capstone_Test_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 5 minutes</span>
+              <div id="times-div-Capstone_Test_Suite">
+              </div> <!-- times-div-Capstone_Test_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Capstone_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Capstone Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Capstone_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Capstone_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">runners.TestRunner</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@73c25e8)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Register user with valid details", "User Signup and Login Module")</span>
+                <span class="method-start">1905 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify signup validation messages for empty fields", "User Signup and Login Module")</span>
+                <span class="method-start">37367 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify login validation messages for empty fields", "User Signup and Login Module")</span>
+                <span class="method-start">46974 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify account details validation for empty required fields", "User Signup and Login Module")</span>
+                <span class="method-start">55779 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Register user with existing email", "User Signup and Login Module")</span>
+                <span class="method-start">67295 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Login with valid credentials", "User Signup and Login Module")</span>
+                <span class="method-start">82622 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Login with invalid credentials", "User Signup and Login Module")</span>
+                <span class="method-start">105278 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify logout functionality", "User Signup and Login Module")</span>
+                <span class="method-start">116553 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Delete the registered user account", "User Signup and Login Module")</span>
+                <span class="method-start">136865 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify cart total amount matches price multiplied by quantity", "Cart Module")</span>
+                <span class="method-start">162632 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Add product and update quantity from details page", "Cart and Checkout Module")</span>
+                <span class="method-start">190431 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Remove product from cart", "Cart and Checkout Module")</span>
+                <span class="method-start">213960 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Proceed to checkout and place order successfully", "Cart and Checkout Module")</span>
+                <span class="method-start">236942 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Search products using keyword", "Products Search and Category Filtering Module")</span>
+                <span class="method-start">306070 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify product details", "Products Search and Category Filtering Module")</span>
+                <span class="method-start">319937 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify product category filtering", "Products Search and Category Filtering Module")</span>
+                <span class="method-start">331438 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Submit contact form with valid data and file upload", "Contact Us Form Submission")</span>
+                <span class="method-start">341807 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">351281 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

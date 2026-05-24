@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="353.856" tests="17" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\Jyoti\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Jyoti\OneDrive\Desktop\Capstone_Jp\target\test-classes;C:\Users\Jyoti\OneDrive\Desktop\Capstone_Jp\target\classes;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-java\4.15.0\selenium-java-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-api\4.15.0\selenium-api-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.15.0\selenium-chrome-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.15.0\selenium-chromium-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-json\4.15.0\selenium-json-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.15.0\selenium-manager-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v117\4.15.0\selenium-devtools-v117-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v118\4.15.0\selenium-devtools-v118-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v119\4.15.0\selenium-devtools-v119-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.15.0\selenium-devtools-v85-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.15.0\selenium-edge-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.15.0\selenium-firefox-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-http\4.15.0\selenium-http-4.15.0.jar;C:\Users\Jyoti\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.15.0\selenium-ie-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.15.0\selenium-remote-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;C:\Users\Jyoti\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\Jyoti\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Jyoti\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Jyoti\.m2\repository\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\Jyoti\.m2\repository\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\Jyoti\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-api\1.28.0\opentelemetry-api-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-context\1.28.0\opentelemetry-context-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.28.0\opentelemetry-exporter-logging-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.28.0\opentelemetry-sdk-metrics-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.28.0-alpha\opentelemetry-extension-incubator-1.28.0-alpha.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.28.0\opentelemetry-sdk-logs-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.28.0\opentelemetry-sdk-common-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.28.0\opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.28.0\opentelemetry-sdk-extension-autoconfigure-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.28.0-alpha\opentelemetry-api-events-1.28.0-alpha.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.28.0\opentelemetry-sdk-trace-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.28.0\opentelemetry-sdk-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\Jyoti\.m2\repository\net\bytebuddy\byte-buddy\1.14.5\byte-buddy-1.14.5.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-os\4.15.0\selenium-os-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.15.0\selenium-safari-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-support\4.15.0\selenium-support-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\testng\testng\7.8.0\testng-7.8.0.jar;C:\Users\Jyoti\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Jyoti\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Jyoti\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\Jyoti\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-testng\7.14.0\cucumber-testng-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\github\bonigarcia\webdrivermanager\5.6.2\webdrivermanager-5.6.2.jar;C:\Users\Jyoti\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\Jyoti\.m2\repository\com\github\docker-java\docker-java\3.3.4\docker-java-3.3.4.jar;C:\Users\Jyoti\.m2\repository\com\github\docker-java\docker-java-core\3.3.4\docker-java-core-3.3.4.jar;C:\Users\Jyoti\.m2\repository\com\github\docker-java\docker-java-api\3.3.4\docker-java-api-3.3.4.jar;C:\Users\Jyoti\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\Jyoti\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\Jyoti\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\Jyoti\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\Jyoti\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\Jyoti\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\Jyoti\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\Jyoti\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.4\docker-java-transport-httpclient5-3.3.4.jar;C:\Users\Jyoti\.m2\repository\com\github\docker-java\docker-java-transport\3.3.4\docker-java-transport-3.3.4.jar;C:\Users\Jyoti\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\Jyoti\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\Jyoti\.m2\repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;C:\Users\Jyoti\.m2\repository\org\apache\commons\commons-compress\1.24.0\commons-compress-1.24.0.jar;C:\Users\Jyoti\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\Jyoti\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\Jyoti\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\Jyoti\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\extentreports-cucumber7-adapter\1.14.0\extentreports-cucumber7-adapter-1.14.0.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\extent-pdf-report\2.12.0\extent-pdf-report-2.12.0.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\cucumber-pdf-report\2.14.0\cucumber-pdf-report-2.14.0.jar;C:\Users\Jyoti\.m2\repository\org\apache\pdfbox\pdfbox\2.0.26\pdfbox-2.0.26.jar;C:\Users\Jyoti\.m2\repository\org\apache\pdfbox\fontbox\2.0.26\fontbox-2.0.26.jar;C:\Users\Jyoti\.m2\repository\org\knowm\xchart\xchart\3.8.0\xchart-3.8.0.jar;C:\Users\Jyoti\.m2\repository\de\erichseifert\vectorgraphics2d\VectorGraphics2D\0.13\VectorGraphics2D-0.13.jar;C:\Users\Jyoti\.m2\repository\de\rototor\pdfbox\graphics2d\0.30\graphics2d-0.30.jar;C:\Users\Jyoti\.m2\repository\com\madgag\animated-gif-lib\1.4\animated-gif-lib-1.4.jar;C:\Users\Jyoti\.m2\repository\org\yaml\snakeyaml\2.0\snakeyaml-2.0.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\table-layout\1.5.1\table-layout-1.5.1.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\rest-assured-cucumber-pdf-report\1.5.0\rest-assured-cucumber-pdf-report-1.5.0.jar;C:\Users\Jyoti\.m2\repository\org\jsoup\jsoup\1.15.3\jsoup-1.15.3.jar;C:\Users\Jyoti\.m2\repository\com\aventstack\klov-reporter\5.1.0\klov-reporter-5.1.0.jar;C:\Users\Jyoti\.m2\repository\org\mongodb\mongodb-driver\3.6.4\mongodb-driver-3.6.4.jar;C:\Users\Jyoti\.m2\repository\org\mongodb\mongodb-driver-core\3.6.4\mongodb-driver-core-3.6.4.jar;C:\Users\Jyoti\.m2\repository\org\mongodb\bson\3.6.4\bson-3.6.4.jar;C:\Users\Jyoti\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Jyoti\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Jyoti\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Jyoti\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Jyoti\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\htmlextentreporter\1.1.0\htmlextentreporter-1.1.0.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\extent-excel-report\1.4.0\extent-excel-report-1.4.0.jar;C:\Users\Jyoti\.m2\repository\org\apache\poi\poi\5.2.3\poi-5.2.3.jar;C:\Users\Jyoti\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\Jyoti\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\Jyoti\.m2\repository\com\zaxxer\SparseBitSet\1.2\SparseBitSet-1.2.jar;C:\Users\Jyoti\.m2\repository\org\apache\logging\log4j\log4j-api\2.18.0\log4j-api-2.18.0.jar;C:\Users\Jyoti\.m2\repository\org\apache\poi\poi-ooxml\5.2.3\poi-ooxml-5.2.3.jar;C:\Users\Jyoti\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.3\poi-ooxml-lite-5.2.3.jar;C:\Users\Jyoti\.m2\repository\org\apache\xmlbeans\xmlbeans\5.1.1\xmlbeans-5.1.1.jar;C:\Users\Jyoti\.m2\repository\com\github\virtuald\curvesapi\1.07\curvesapi-1.07.jar;C:\Users\Jyoti\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\Jyoti\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\Jyoti\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\Jyoti\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\Jyoti\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="D:\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.10.v20260205-0638\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\Jyoti\AppData\Local\Temp\surefire7832568513334410338\surefirebooter-20260524202204068_3.jar C:\Users\Jyoti\AppData\Local\Temp\surefire7832568513334410338 2026-05-24T20-22-03_550-jvmRun1 surefire-20260524202204068_1tmp surefire_0-20260524202204068_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Jyoti\OneDrive\Desktop\Capstone_Jp\target\test-classes;C:\Users\Jyoti\OneDrive\Desktop\Capstone_Jp\target\classes;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-java\4.15.0\selenium-java-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-api\4.15.0\selenium-api-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.15.0\selenium-chrome-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.15.0\selenium-chromium-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-json\4.15.0\selenium-json-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.15.0\selenium-manager-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v117\4.15.0\selenium-devtools-v117-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v118\4.15.0\selenium-devtools-v118-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v119\4.15.0\selenium-devtools-v119-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.15.0\selenium-devtools-v85-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.15.0\selenium-edge-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.15.0\selenium-firefox-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-http\4.15.0\selenium-http-4.15.0.jar;C:\Users\Jyoti\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.15.0\selenium-ie-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.15.0\selenium-remote-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;C:\Users\Jyoti\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\Jyoti\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Jyoti\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Jyoti\.m2\repository\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\Jyoti\.m2\repository\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\Jyoti\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-api\1.28.0\opentelemetry-api-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-context\1.28.0\opentelemetry-context-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.28.0\opentelemetry-exporter-logging-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.28.0\opentelemetry-sdk-metrics-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.28.0-alpha\opentelemetry-extension-incubator-1.28.0-alpha.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.28.0\opentelemetry-sdk-logs-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.28.0\opentelemetry-sdk-common-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.28.0\opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.28.0\opentelemetry-sdk-extension-autoconfigure-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.28.0-alpha\opentelemetry-api-events-1.28.0-alpha.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.28.0\opentelemetry-sdk-trace-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.28.0\opentelemetry-sdk-1.28.0.jar;C:\Users\Jyoti\.m2\repository\io\opentelemetry\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\Jyoti\.m2\repository\net\bytebuddy\byte-buddy\1.14.5\byte-buddy-1.14.5.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-os\4.15.0\selenium-os-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.15.0\selenium-safari-driver-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\seleniumhq\selenium\selenium-support\4.15.0\selenium-support-4.15.0.jar;C:\Users\Jyoti\.m2\repository\org\testng\testng\7.8.0\testng-7.8.0.jar;C:\Users\Jyoti\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Jyoti\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Jyoti\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\Jyoti\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Jyoti\.m2\repository\io\cucumber\cucumber-testng\7.14.0\cucumber-testng-7.14.0.jar;C:\Users\Jyoti\.m2\repository\io\github\bonigarcia\webdrivermanager\5.6.2\webdrivermanager-5.6.2.jar;C:\Users\Jyoti\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\Jyoti\.m2\repository\com\github\docker-java\docker-java\3.3.4\docker-java-3.3.4.jar;C:\Users\Jyoti\.m2\repository\com\github\docker-java\docker-java-core\3.3.4\docker-java-core-3.3.4.jar;C:\Users\Jyoti\.m2\repository\com\github\docker-java\docker-java-api\3.3.4\docker-java-api-3.3.4.jar;C:\Users\Jyoti\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\Jyoti\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\Jyoti\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\Jyoti\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\Jyoti\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\Jyoti\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\Jyoti\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\Jyoti\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.4\docker-java-transport-httpclient5-3.3.4.jar;C:\Users\Jyoti\.m2\repository\com\github\docker-java\docker-java-transport\3.3.4\docker-java-transport-3.3.4.jar;C:\Users\Jyoti\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\Jyoti\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\Jyoti\.m2\repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;C:\Users\Jyoti\.m2\repository\org\apache\commons\commons-compress\1.24.0\commons-compress-1.24.0.jar;C:\Users\Jyoti\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\Jyoti\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\Jyoti\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\Jyoti\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\extentreports-cucumber7-adapter\1.14.0\extentreports-cucumber7-adapter-1.14.0.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\extent-pdf-report\2.12.0\extent-pdf-report-2.12.0.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\cucumber-pdf-report\2.14.0\cucumber-pdf-report-2.14.0.jar;C:\Users\Jyoti\.m2\repository\org\apache\pdfbox\pdfbox\2.0.26\pdfbox-2.0.26.jar;C:\Users\Jyoti\.m2\repository\org\apache\pdfbox\fontbox\2.0.26\fontbox-2.0.26.jar;C:\Users\Jyoti\.m2\repository\org\knowm\xchart\xchart\3.8.0\xchart-3.8.0.jar;C:\Users\Jyoti\.m2\repository\de\erichseifert\vectorgraphics2d\VectorGraphics2D\0.13\VectorGraphics2D-0.13.jar;C:\Users\Jyoti\.m2\repository\de\rototor\pdfbox\graphics2d\0.30\graphics2d-0.30.jar;C:\Users\Jyoti\.m2\repository\com\madgag\animated-gif-lib\1.4\animated-gif-lib-1.4.jar;C:\Users\Jyoti\.m2\repository\org\yaml\snakeyaml\2.0\snakeyaml-2.0.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\table-layout\1.5.1\table-layout-1.5.1.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\rest-assured-cucumber-pdf-report\1.5.0\rest-assured-cucumber-pdf-report-1.5.0.jar;C:\Users\Jyoti\.m2\repository\org\jsoup\jsoup\1.15.3\jsoup-1.15.3.jar;C:\Users\Jyoti\.m2\repository\com\aventstack\klov-reporter\5.1.0\klov-reporter-5.1.0.jar;C:\Users\Jyoti\.m2\repository\org\mongodb\mongodb-driver\3.6.4\mongodb-driver-3.6.4.jar;C:\Users\Jyoti\.m2\repository\org\mongodb\mongodb-driver-core\3.6.4\mongodb-driver-core-3.6.4.jar;C:\Users\Jyoti\.m2\repository\org\mongodb\bson\3.6.4\bson-3.6.4.jar;C:\Users\Jyoti\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Jyoti\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Jyoti\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Jyoti\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Jyoti\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\htmlextentreporter\1.1.0\htmlextentreporter-1.1.0.jar;C:\Users\Jyoti\.m2\repository\tech\grasshopper\extent-excel-report\1.4.0\extent-excel-report-1.4.0.jar;C:\Users\Jyoti\.m2\repository\org\apache\poi\poi\5.2.3\poi-5.2.3.jar;C:\Users\Jyoti\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\Jyoti\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\Jyoti\.m2\repository\com\zaxxer\SparseBitSet\1.2\SparseBitSet-1.2.jar;C:\Users\Jyoti\.m2\repository\org\apache\logging\log4j\log4j-api\2.18.0\log4j-api-2.18.0.jar;C:\Users\Jyoti\.m2\repository\org\apache\poi\poi-ooxml\5.2.3\poi-ooxml-5.2.3.jar;C:\Users\Jyoti\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.3\poi-ooxml-lite-5.2.3.jar;C:\Users\Jyoti\.m2\repository\org\apache\xmlbeans\xmlbeans\5.1.1\xmlbeans-5.1.1.jar;C:\Users\Jyoti\.m2\repository\com\github\virtuald\curvesapi\1.07\curvesapi-1.07.jar;C:\Users\Jyoti\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\Jyoti\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\Jyoti\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\Jyoti\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\Jyoti\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Jyoti"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="D:\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.10.v20260205-0638\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Jyoti\OneDrive\Desktop\Capstone_Jp"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Jyoti\AppData\Local\Temp\surefire7832568513334410338\surefirebooter-20260524202204068_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.10+7-LTS"/>
+    <property name="user.name" value="Jyoti"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.10+7"/>
+    <property name="localRepository" value="C:\Users\Jyoti\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\Jyoti\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="C:\Users\Jyoti\OneDrive\Desktop\Capstone_Jp"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="D:\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.10.v20260205-0638\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\Jyoti\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\Jyoti\bin;D:\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.10.v20260205-0638\jre\bin\server;D:\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.10.v20260205-0638\jre\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Java\jdk-20\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Users\Jyoti\Downloads\apache-maven-3.9.16-bin\apache-maven-3.9.16\bin;C:\Program Files\cursor\resources\app\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin;C:\Users\Jyoti\AppData\Local\Microsoft\WindowsApps;C:\Users\Jyoti\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Jyoti\.dotnet\tools;D:\eclipse;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.10+7-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Register user with valid details&quot;, &quot;User Signup and Login Module&quot;](1)" classname="runners.TestRunner" time="35.465">
+    <system-out><![CDATA[
+Scenario: Register user with valid details                                                                                                                                                                      # src/test/resources/features/1Login.feature:6
+Initializing browser: chrome
+  Given User navigates to the home page                                                                                                                                                                         # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Signup / Login button                                                                                                                                                                      # stepDefinitions.LoginSteps.user_clicks_on_signup_login_button()
+  When User enters name and a unique email address for signup                                                                                                                                                   # stepDefinitions.LoginSteps.user_enters_name_and_a_unique_email_address_for_signup()
+  And User clicks Signup button                                                                                                                                                                                 # stepDefinitions.LoginSteps.user_clicks_signup_button()
+  Then User should be redirected to the account creation form page                                                                                                                                              # stepDefinitions.LoginSteps.user_should_be_redirected_to_the_account_creation_form_page()
+  When User fills the registration form details with "Mr.", "Password123!", "21", "May", "1995", "John", "Doe", "Acme Corp", "123 Main St", "United States", "New York", "New York City", "10001", "1234567890" # stepDefinitions.LoginSteps.user_fills_the_registration_form_details(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+  And User clicks Create Account button                                                                                                                                                                         # stepDefinitions.LoginSteps.user_clicks_create_account_button()
+  Then Verify "ACCOUNT CREATED!" message is displayed                                                                                                                                                           # stepDefinitions.LoginSteps.verify_message_is_displayed(java.lang.String)
+  And User clicks Continue button                                                                                                                                                                               # stepDefinitions.LoginSteps.user_clicks_continue_button()
+  Then Verify user is logged in as the registered name                                                                                                                                                          # stepDefinitions.LoginSteps.verify_user_is_logged_in_as_the_registered_name()
+  When User clicks Logout button                                                                                                                                                                                # stepDefinitions.LoginSteps.user_clicks_logout_button()
+  Then Verify user is redirected to the login page                                                                                                                                                              # stepDefinitions.LoginSteps.verify_user_is_redirected_to_the_login_page()
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+May 24, 2026 8:22:17 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:22:17 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify signup validation messages for empty fields&quot;, &quot;User Signup and Login Module&quot;](2)" classname="runners.TestRunner" time="9.595">
+    <system-out><![CDATA[
+Scenario: Verify signup validation messages for empty fields          # src/test/resources/features/1Login.feature:19
+Initializing browser: chrome
+  Given User navigates to the home page                               # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Signup / Login button                            # stepDefinitions.LoginSteps.user_clicks_on_signup_login_button()
+  When User submits signup form with empty name and email             # stepDefinitions.LoginSteps.user_submits_signup_form_with_empty_name_and_email()
+  Then Verify signup form validation is displayed for required fields # stepDefinitions.LoginSteps.verify_signup_form_validation_is_displayed_for_required_fields()
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:22:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:22:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify login validation messages for empty fields&quot;, &quot;User Signup and Login Module&quot;](3)" classname="runners.TestRunner" time="8.804">
+    <system-out><![CDATA[
+Scenario: Verify login validation messages for empty fields          # src/test/resources/features/1Login.feature:24
+Initializing browser: chrome
+  Given User navigates to the home page                              # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Signup / Login button                           # stepDefinitions.LoginSteps.user_clicks_on_signup_login_button()
+  When User submits login form with empty email and password         # stepDefinitions.LoginSteps.user_submits_login_form_with_empty_email_and_password()
+  Then Verify login form validation is displayed for required fields # stepDefinitions.LoginSteps.verify_login_form_validation_is_displayed_for_required_fields()
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:22:55 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:22:55 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify account details validation for empty required fields&quot;, &quot;User Signup and Login Module&quot;](4)" classname="runners.TestRunner" time="11.515">
+    <system-out><![CDATA[
+Scenario: Verify account details validation for empty required fields        # src/test/resources/features/1Login.feature:29
+Initializing browser: chrome
+  Given User navigates to the home page                                      # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Signup / Login button                                   # stepDefinitions.LoginSteps.user_clicks_on_signup_login_button()
+  When User enters name and a unique email address for signup                # stepDefinitions.LoginSteps.user_enters_name_and_a_unique_email_address_for_signup()
+  And User clicks Signup button                                              # stepDefinitions.LoginSteps.user_clicks_signup_button()
+  And User clicks Create Account button without filling required fields      # stepDefinitions.LoginSteps.user_clicks_create_account_button_without_filling_required_fields()
+  Then Verify registration form validation is displayed for first name field # stepDefinitions.LoginSteps.verify_registration_form_validation_is_displayed_for_first_name_field()
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:23:04 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:23:04 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Register user with existing email&quot;, &quot;User Signup and Login Module&quot;](5)" classname="runners.TestRunner" time="15.327">
+    <system-out><![CDATA[
+Scenario: Register user with existing email                                          # src/test/resources/features/1Login.feature:36
+Initializing browser: chrome
+  Given User navigates to the home page                                              # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  Given User has registered a test account with password "Password123!"              # stepDefinitions.LoginSteps.user_has_registered_a_test_account_with_password(java.lang.String)
+  And User navigates to the home page                                                # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Signup / Login button                                           # stepDefinitions.LoginSteps.user_clicks_on_signup_login_button()
+  When User enters name "Capstone Tester" and the registered unique email for signup # stepDefinitions.LoginSteps.user_enters_name_and_the_registered_unique_email_for_signup(java.lang.String)
+  And User clicks Signup button                                                      # stepDefinitions.LoginSteps.user_clicks_signup_button()
+  Then Verify signup error message "Email Address already exist!" is displayed       # stepDefinitions.LoginSteps.verify_signup_error_message_is_displayed(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:23:16 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:23:16 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login with valid credentials&quot;, &quot;User Signup and Login Module&quot;](6)" classname="runners.TestRunner" time="22.652">
+    <system-out><![CDATA[
+Scenario: Login with valid credentials                                               # src/test/resources/features/1Login.feature:44
+Initializing browser: chrome
+  Given User navigates to the home page                                              # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  Given User has registered a test account with password "Password123!"              # stepDefinitions.LoginSteps.user_has_registered_a_test_account_with_password(java.lang.String)
+  And User navigates to the home page                                                # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Signup / Login button                                           # stepDefinitions.LoginSteps.user_clicks_on_signup_login_button()
+  When User enters the registered unique email and password "Password123!" for login # stepDefinitions.LoginSteps.user_enters_the_registered_unique_email_and_password_for_login(java.lang.String)
+  And User clicks Login button                                                       # stepDefinitions.LoginSteps.user_clicks_login_button()
+  Then Verify user is logged in as the registered name                               # stepDefinitions.LoginSteps.verify_user_is_logged_in_as_the_registered_name()
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:23:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:23:31 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login with invalid credentials&quot;, &quot;User Signup and Login Module&quot;](7)" classname="runners.TestRunner" time="11.274">
+    <system-out><![CDATA[
+Scenario: Login with invalid credentials                                                                      # src/test/resources/features/1Login.feature:52
+Initializing browser: chrome
+  Given User navigates to the home page                                                                       # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Signup / Login button                                                                    # stepDefinitions.LoginSteps.user_clicks_on_signup_login_button()
+  When User enters invalid email "invalid_user_capstone@gmail.com" and password "WrongPassword123!" for login # stepDefinitions.LoginSteps.user_enters_invalid_email_and_password_for_login(java.lang.String,java.lang.String)
+  And User clicks Login button                                                                                # stepDefinitions.LoginSteps.user_clicks_login_button()
+  Then Verify login error message "Your email or password is incorrect!" is displayed                         # stepDefinitions.LoginSteps.verify_login_error_message_is_displayed(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:23:54 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:23:54 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify logout functionality&quot;, &quot;User Signup and Login Module&quot;](8)" classname="runners.TestRunner" time="20.308">
+    <system-out><![CDATA[
+Scenario: Verify logout functionality                                                # src/test/resources/features/1Login.feature:58
+Initializing browser: chrome
+  Given User navigates to the home page                                              # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  Given User has registered a test account with password "Password123!"              # stepDefinitions.LoginSteps.user_has_registered_a_test_account_with_password(java.lang.String)
+  And User navigates to the home page                                                # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Signup / Login button                                           # stepDefinitions.LoginSteps.user_clicks_on_signup_login_button()
+  When User enters the registered unique email and password "Password123!" for login # stepDefinitions.LoginSteps.user_enters_the_registered_unique_email_and_password_for_login(java.lang.String)
+  And User clicks Login button                                                       # stepDefinitions.LoginSteps.user_clicks_login_button()
+  Then Verify user is logged in as the registered name                               # stepDefinitions.LoginSteps.verify_user_is_logged_in_as_the_registered_name()
+  When User clicks Logout button                                                     # stepDefinitions.LoginSteps.user_clicks_logout_button()
+  Then Verify user is redirected to the login page                                   # stepDefinitions.LoginSteps.verify_user_is_redirected_to_the_login_page()
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:24:05 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:24:05 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Delete the registered user account&quot;, &quot;User Signup and Login Module&quot;](9)" classname="runners.TestRunner" time="25.767">
+    <system-out><![CDATA[
+Scenario: Delete the registered user account                                         # src/test/resources/features/1Login.feature:68
+Initializing browser: chrome
+  Given User navigates to the home page                                              # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  Given User has registered a test account with password "Password123!"              # stepDefinitions.LoginSteps.user_has_registered_a_test_account_with_password(java.lang.String)
+  And User navigates to the home page                                                # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Signup / Login button                                           # stepDefinitions.LoginSteps.user_clicks_on_signup_login_button()
+  When User enters the registered unique email and password "Password123!" for login # stepDefinitions.LoginSteps.user_enters_the_registered_unique_email_and_password_for_login(java.lang.String)
+  And User clicks Login button                                                       # stepDefinitions.LoginSteps.user_clicks_login_button()
+  Then Verify user is logged in as the registered name                               # stepDefinitions.LoginSteps.verify_user_is_logged_in_as_the_registered_name()
+  When User clicks Delete Account button                                             # stepDefinitions.LoginSteps.user_clicks_delete_account_button()
+  Then Verify "ACCOUNT DELETED!" message is displayed                                # stepDefinitions.LoginSteps.verify_message_is_displayed(java.lang.String)
+  And User clicks Continue button                                                    # stepDefinitions.LoginSteps.user_clicks_continue_button()
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:24:25 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:24:25 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify cart total amount matches price multiplied by quantity&quot;, &quot;Cart Module&quot;](10)" classname="runners.TestRunner" time="27.798">
+    <system-out><![CDATA[
+Scenario: Verify cart total amount matches price multiplied by quantity      # src/test/resources/features/2Cart.feature:3
+Initializing browser: chrome
+  Given User navigates to the home page                                      # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Products button                                         # stepDefinitions.SearchSteps.user_clicks_on_products_button()
+  When User clicks on View Product for the first product                     # stepDefinitions.SearchSteps.user_clicks_on_view_product_for_the_first_product()
+  And User updates quantity to "3" on product details page                   # stepDefinitions.CheckoutSteps.user_updates_quantity_to_on_product_details_page(java.lang.String)
+  And User clicks Add to Cart button on product details page                 # stepDefinitions.CheckoutSteps.user_clicks_add_to_cart_button_on_product_details_page()
+  And User clicks View Cart link on modal popup                              # stepDefinitions.CheckoutSteps.user_clicks_view_cart_link_on_modal_popup()
+  Then Verify user is on the cart page                                       # stepDefinitions.CheckoutSteps.verify_user_is_on_the_cart_page()
+  And Verify product "1" is in the cart with quantity "3"                    # stepDefinitions.CheckoutSteps.verify_product_is_in_the_cart_with_quantity(java.lang.String,java.lang.String)
+  And Verify product "1" line total equals unit price multiplied by quantity # stepDefinitions.CheckoutSteps.verify_product_line_total_equals_unit_price_multiplied_by_quantity(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:24:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:24:51 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Add product and update quantity from details page&quot;, &quot;Cart and Checkout Module&quot;](11)" classname="runners.TestRunner" time="23.528">
+    <system-out><![CDATA[
+Scenario: Add product and update quantity from details page  # src/test/resources/features/3Checkout.feature:3
+Initializing browser: chrome
+  Given User navigates to the home page                      # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Products button                         # stepDefinitions.SearchSteps.user_clicks_on_products_button()
+  When User clicks on View Product for the first product     # stepDefinitions.SearchSteps.user_clicks_on_view_product_for_the_first_product()
+  And User updates quantity to "4" on product details page   # stepDefinitions.CheckoutSteps.user_updates_quantity_to_on_product_details_page(java.lang.String)
+  And User clicks Add to Cart button on product details page # stepDefinitions.CheckoutSteps.user_clicks_add_to_cart_button_on_product_details_page()
+  And User clicks View Cart link on modal popup              # stepDefinitions.CheckoutSteps.user_clicks_view_cart_link_on_modal_popup()
+  Then Verify user is on the cart page                       # stepDefinitions.CheckoutSteps.verify_user_is_on_the_cart_page()
+  And Verify product "1" is in the cart with quantity "4"    # stepDefinitions.CheckoutSteps.verify_product_is_in_the_cart_with_quantity(java.lang.String,java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:25:19 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:25:19 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Remove product from cart&quot;, &quot;Cart and Checkout Module&quot;](12)" classname="runners.TestRunner" time="22.981">
+    <system-out><![CDATA[
+Scenario: Remove product from cart                        # src/test/resources/features/3Checkout.feature:13
+Initializing browser: chrome
+  Given User navigates to the home page                   # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Products button                      # stepDefinitions.SearchSteps.user_clicks_on_products_button()
+  When User adds product "1" to cart from product list    # stepDefinitions.CheckoutSteps.user_adds_product_to_cart_from_product_list(java.lang.String)
+  And User clicks Continue Shopping button on modal popup # stepDefinitions.CheckoutSteps.user_clicks_continue_shopping_button_on_modal_popup()
+  And User clicks on Cart navigation button               # stepDefinitions.CheckoutSteps.user_clicks_on_cart_navigation_button()
+  Then Verify user is on the cart page                    # stepDefinitions.CheckoutSteps.verify_user_is_on_the_cart_page()
+  And Verify product "1" is in the cart                   # stepDefinitions.CheckoutSteps.verify_product_is_in_the_cart(java.lang.String)
+  When User removes product "1" from cart                 # stepDefinitions.CheckoutSteps.user_removes_product_from_cart(java.lang.String)
+  Then Verify product "1" is no longer in the cart        # stepDefinitions.CheckoutSteps.verify_product_is_no_longer_in_the_cart(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:25:42 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:25:42 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Proceed to checkout and place order successfully&quot;, &quot;Cart and Checkout Module&quot;](13)" classname="runners.TestRunner" time="69.126">
+    <system-out><![CDATA[
+Scenario: Proceed to checkout and place order successfully                                                                                                                                                                # src/test/resources/features/3Checkout.feature:24
+Initializing browser: chrome
+  Given User navigates to the home page                                                                                                                                                                                   # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Signup / Login button                                                                                                                                                                                # stepDefinitions.LoginSteps.user_clicks_on_signup_login_button()
+  When User enters name "Capstone Tester" and a unique email address for signup                                                                                                                                           # stepDefinitions.LoginSteps.user_enters_name_and_a_unique_email_for_signup(java.lang.String)
+  And User clicks Signup button                                                                                                                                                                                           # stepDefinitions.LoginSteps.user_clicks_signup_button()
+  And User fills the registration form details with "Mr.", "Password123!", "21", "May", "1995", "Capstone Tester", "Doe", "Acme Corp", "123 Main St", "United States", "New York", "New York City", "10001", "1234567890" # stepDefinitions.LoginSteps.user_fills_the_registration_form_details(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+  And User clicks Create Account button                                                                                                                                                                                   # stepDefinitions.LoginSteps.user_clicks_create_account_button()
+  And User clicks Continue button                                                                                                                                                                                         # stepDefinitions.LoginSteps.user_clicks_continue_button()
+  Then Verify user is logged in as the registered name                                                                                                                                                                    # stepDefinitions.LoginSteps.verify_user_is_logged_in_as_the_registered_name()
+  And User ensures logged in session before checkout                                                                                                                                                                      # stepDefinitions.CheckoutSteps.user_ensures_logged_in_session_before_checkout()
+  When User clicks on Products button                                                                                                                                                                                     # stepDefinitions.SearchSteps.user_clicks_on_products_button()
+  And User adds product "1" to cart from product list                                                                                                                                                                     # stepDefinitions.CheckoutSteps.user_adds_product_to_cart_from_product_list(java.lang.String)
+  And User clicks View Cart link on modal popup                                                                                                                                                                           # stepDefinitions.CheckoutSteps.user_clicks_view_cart_link_on_modal_popup()
+  Then Verify user is on the cart page                                                                                                                                                                                    # stepDefinitions.CheckoutSteps.verify_user_is_on_the_cart_page()
+  And Verify product "1" is in the cart                                                                                                                                                                                   # stepDefinitions.CheckoutSteps.verify_product_is_in_the_cart(java.lang.String)
+  When User clicks Proceed to Checkout button                                                                                                                                                                             # stepDefinitions.CheckoutSteps.user_clicks_proceed_to_checkout_button()
+  Then Verify order review section is displayed                                                                                                                                                                           # stepDefinitions.CheckoutSteps.verify_order_review_section_is_displayed()
+  And Verify order review grand total matches saved cart line total                                                                                                                                                       # stepDefinitions.CheckoutSteps.verify_order_review_grand_total_matches_saved_cart_line_total()
+  And Verify that delivery address block contains name "Capstone Tester" and address "123 Main St"                                                                                                                        # stepDefinitions.CheckoutSteps.verify_that_delivery_address_block_contains_name_and_address(java.lang.String,java.lang.String)
+  When User enters comment "Please deliver between 9 AM and 5 PM" in description box                                                                                                                                      # stepDefinitions.CheckoutSteps.user_enters_comment_in_description_box(java.lang.String)
+  And User clicks Place Order button                                                                                                                                                                                      # stepDefinitions.CheckoutSteps.user_clicks_place_order_button()
+  And User enters payment card details with name "John Doe", number "4111111111111111", cvc "123", expiry month "12", and expiry year "2030"                                                                              # stepDefinitions.CheckoutSteps.user_enters_payment_card_details(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+  And User clicks Pay and Confirm Order button                                                                                                                                                                            # stepDefinitions.CheckoutSteps.user_clicks_pay_and_confirm_order_button()
+  Then Verify "ORDER PLACED!" success message is displayed                                                                                                                                                                # stepDefinitions.CheckoutSteps.verify_success_message_is_displayed(java.lang.String)
+  When User clicks Delete Account button                                                                                                                                                                                  # stepDefinitions.LoginSteps.user_clicks_delete_account_button()
+  Then Verify "ACCOUNT DELETED!" message is displayed                                                                                                                                                                     # stepDefinitions.LoginSteps.verify_message_is_displayed(java.lang.String)
+  And User clicks Continue button                                                                                                                                                                                         # stepDefinitions.LoginSteps.user_clicks_continue_button()
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:26:05 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:26:05 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Search products using keyword&quot;, &quot;Products Search and Category Filtering Module&quot;](14)" classname="runners.TestRunner" time="13.863">
+    <system-out><![CDATA[
+Scenario: Search products using keyword             # src/test/resources/features/4Search.feature:7
+Initializing browser: chrome
+  Given User navigates to the home page             # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Products button                # stepDefinitions.SearchSteps.user_clicks_on_products_button()
+  Then Verify user is on All Products page          # stepDefinitions.SearchSteps.verify_user_is_on_all_products_page()
+  When User searches for product keyword "Blue"     # stepDefinitions.SearchSteps.user_searches_for_product_keyword(java.lang.String)
+  Then Verify "Searched Products" header is visible # stepDefinitions.SearchSteps.verify_header_is_visible(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:27:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:27:15 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product details&quot;, &quot;Products Search and Category Filtering Module&quot;](15)" classname="runners.TestRunner" time="11.5">
+    <system-out><![CDATA[
+Scenario: Verify product details                                                             # src/test/resources/features/4Search.feature:12
+Initializing browser: chrome
+  Given User navigates to the home page                                                      # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Products button                                                         # stepDefinitions.SearchSteps.user_clicks_on_products_button()
+  Then Verify user is on All Products page                                                   # stepDefinitions.SearchSteps.verify_user_is_on_all_products_page()
+  When User clicks on View Product for the first product                                     # stepDefinitions.SearchSteps.user_clicks_on_view_product_for_the_first_product()
+  Then Verify product details page is visible                                                # stepDefinitions.SearchSteps.verify_product_details_page_is_visible()
+  And Verify product name, category, price, availability, condition, and brand are displayed # stepDefinitions.SearchSteps.verify_product_name_category_price_availability_condition_and_brand_are_displayed()
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:27:28 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:27:28 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product category filtering&quot;, &quot;Products Search and Category Filtering Module&quot;](16)" classname="runners.TestRunner" time="10.367">
+    <system-out><![CDATA[
+Scenario: Verify product category filtering                              # src/test/resources/features/4Search.feature:18
+Initializing browser: chrome
+  Given User navigates to the home page                                  # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Products button                                     # stepDefinitions.SearchSteps.user_clicks_on_products_button()
+  When User clicks on Women category in the left sidebar                 # stepDefinitions.SearchSteps.user_clicks_on_women_category_in_the_left_sidebar()
+  And User clicks on Dress subcategory link                              # stepDefinitions.SearchSteps.user_clicks_on_dress_subcategory_link()
+  Then Verify that the category page heading is "WOMEN - DRESS PRODUCTS" # stepDefinitions.SearchSteps.verify_that_the_category_page_heading_is(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:27:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:27:40 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Submit contact form with valid data and file upload&quot;, &quot;Contact Us Form Submission&quot;](17)" classname="runners.TestRunner" time="9.437">
+    <system-out><![CDATA[
+Scenario: Submit contact form with valid data and file upload                                                                                                        # src/test/resources/features/5ContactUs.feature:3
+Initializing browser: chrome
+  Given User navigates to the home page                                                                                                                              # stepDefinitions.LoginSteps.user_navigates_to_the_home_page()
+  And User clicks on Contact us button                                                                                                                               # stepDefinitions.ContactUsSteps.user_clicks_on_contact_us_button()
+  When User fills the contact form with name "John Doe", email "john@test.com", subject "Testing Support", and message "This is a capstone automation test message." # stepDefinitions.ContactUsSteps.user_fills_the_contact_form(java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+  And User uploads a sample test file                                                                                                                                # stepDefinitions.ContactUsSteps.user_uploads_a_sample_test_file()
+  And User clicks Contact Us Submit button                                                                                                                           # stepDefinitions.ContactUsSteps.user_clicks_contact_us_submit_button()
+  And User accepts the confirmation browser popup alert                                                                                                              # stepDefinitions.ContactUsSteps.user_accepts_the_confirmation_browser_popup_alert()
+  Then Verify contact form success message "Success! Your details have been submitted successfully." is displayed                                                    # stepDefinitions.ContactUsSteps.verify_contact_form_success_message_is_displayed(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[May 24, 2026 8:27:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 148
+May 24, 2026 8:27:50 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>
